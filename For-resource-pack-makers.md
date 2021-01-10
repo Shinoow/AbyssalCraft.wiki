@@ -3,7 +3,7 @@ As of AbyssalCraft **1.9.12** there's now a file in the resource directory `asse
 Here's a breakdown of the default file with comments for each field (worth noting that comments aren't actually allowed in JSON files, so don't leave them in there):
 ```
 {
-    "version": 1, //version of the file, increments whenever I add a new field to the file.
+    "version": 2, //version of the file, increments whenever I add a new field to the file.
     // If a version 2 file is overridden by a version 1 file from a resource pack,
     // all of the new fields will keep their default values
     "crystalColors": [
@@ -110,6 +110,8 @@ Here's a breakdown of the default file with comments for each field (worth notin
     "jzaharDeathB": 178, //J'zahar death animation B
     "implosionR": 255, //implosion visual R
     "implosionG": 255, //implosion visual G
-    "implosionB": 255  //implosion visual B
+    "implosionB": 255,  //implosion visual B
+    "coraliumAntidotePotionColor": "0x00ff06", //Coralium Antidote Potion Color
+    "dreadAntidotePotionColor": "0x00ff06" //Dread Antidote Potion Color
 }
 ```
