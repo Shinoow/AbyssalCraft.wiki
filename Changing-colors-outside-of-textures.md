@@ -117,3 +117,7 @@ Here's a breakdown of the default file with comments for each field (worth notin
     "dreadAntidotePotionColor": "0x00ff06" //Dread Antidote Potion Color
 }
 ```
+
+I've included an example file here that replaces crystal colors I think? It's 5 years old at the time of writing. 
+
+[Crystal color replacement.zip](https://github.com/user-attachments/files/16192431/Crystal.color.replacement.zip)
