@@ -56,7 +56,9 @@ The following is the JSON file structure (with comments, but don't use comments 
 }
 ```
 
-I've included an example Resource Pack (that I used for testing the feature). It doesn't use the _overlay_ or _colored_ functions. [ArmorData test.zip](https://github.com/user-attachments/files/16192110/ArmorData.test.zip)
+I've included an example Resource Pack (that I used for testing the feature). It doesn't use the _overlay_ or _colored_ functions.
+
+[ArmorData test.zip](https://github.com/user-attachments/files/16192110/ArmorData.test.zip)
 
 All sections are optional, so if you only want to add some colors, you only need to include the **colors** section in your JSON file. But if you add textures for a materials, you need to include two textures (and overlay textures if you're using overlays).
 
