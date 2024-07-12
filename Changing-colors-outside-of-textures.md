@@ -1,5 +1,7 @@
 As of AbyssalCraft **1.9.12** there's now a file in the resource directory `assets/abyssalcraft` named "clientvars.json" which controls some previously hardcoded colors (biomes, crystals, dimension skies to name a few). If you add a copy of that with modified values into your resource pack, those values will be overridden when people use your resource pack (due to how the biome water color property is set, changing that color doesn't take effect until after a full restart).
 
+## Alright, cool, how do I apply this?
+
 Here's a breakdown of the default file with comments for each field (worth noting that comments aren't actually allowed in JSON files, so don't leave them in there):
 ```
 {
